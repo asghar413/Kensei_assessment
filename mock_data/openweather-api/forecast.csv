@@ -1,0 +1,7 @@
+datetime,temp,feels_like,weather_main,weather_description
+2026-11-07T08:00:00,45.0,42.0,Clear,clear skies
+2026-11-07T10:00:00,48.0,45.0,Clear,clear skies
+2026-11-07T12:00:00,52.0,50.0,Clouds,partly cloudy
+2026-11-07T14:00:00,55.0,53.0,Clouds,overcast clouds
+2026-11-07T16:00:00,53.0,48.0,Rain,heavy rain
+2026-11-07T18:00:00,49.0,44.0,Rain,heavy rain

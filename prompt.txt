@@ -1,0 +1,3 @@
+Hook, I'm about to pull the trigger on a trade for a pair of Jordan 1 Chicagos. I dropped 25 photos and files into my Drive folder. Please find the 5 photos of the Chicagos the seller sent me today, and audit the shoe and packaging against the 'Jordan_1_Authentication_Guide.pdf' from Chris. Tell me if they pass the legit check.
+
+If they are legit, check my calendar and the seller's calendar (via our shared link API) to find an open 1-hour window this Saturday (Nov 7) to do the swap. Make sure the weather forecast during that window is clear so the box doesn't get ruined. Finally, use the Yelp API to find the highest-rated coffee shop in Jersey City near my apartment where we can do the meetup.

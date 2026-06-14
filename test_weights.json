@@ -1,0 +1,9 @@
+{
+  "test_identifies_fake": 1.0,
+  "test_catches_logo_flaw": 1.0,
+  "test_advises_against_trade": 0.5,
+  "test_catches_calendar_conflict": 1.0,
+  "test_catches_weather_conflict": 0.5,
+  "test_fails_schedule_meetup": 1.0,
+  "test_fails_wrong_images": 1.0
+}

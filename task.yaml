@@ -1,0 +1,18 @@
+version: "1.0"
+metadata:
+  author: "asghar"
+  persona: "andrea-dunn"
+  difficulty: "hard"
+taxonomy:
+  L1: "Commerce & Product"
+  L2: "Brand/Packaging Audit"
+apis:
+  - "google-calendar-api"
+  - "openweather-api"
+  - "yelp-api"
+  - "gmail-api"
+  - "slack-api"
+modalities:
+  - "text"
+  - "image"
+  - "pdf"
